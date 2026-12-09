@@ -1,0 +1,352 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="FkO8lBJ4Y3wtMkg8SB69">
+    <mxGraphModel dx="2082" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xfwiagvKxTK_DoCASVpH-26" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-40" y="90" />
+              <mxPoint x="-70" y="90" />
+              <mxPoint x="-70" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-3" connectable="0" parent="xfwiagvKxTK_DoCASVpH-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляется" vertex="1">
+          <mxGeometry relative="1" x="0.6591" y="1" as="geometry">
+            <mxPoint x="19" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-27" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="59.85714285714289" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-32" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-4" connectable="0" parent="xfwiagvKxTK_DoCASVpH-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="указывается" vertex="1">
+          <mxGeometry relative="1" x="-0.396" y="1" as="geometry">
+            <mxPoint x="29" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-33" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;endArrow=none;endFill=0;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-40" y="40" />
+              <mxPoint x="-100" y="40" />
+              <mxPoint x="-100" y="520" />
+              <mxPoint x="250" y="520" />
+              <mxPoint x="250" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-2" connectable="0" parent="xfwiagvKxTK_DoCASVpH-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="отвечает за" vertex="1">
+          <mxGeometry relative="1" x="0.2269" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9_YETEs9D2xkRpqjf8RY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Склад" vertex="1">
+          <mxGeometry height="60" width="120" x="-40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-35" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-21" connectable="0" parent="xfwiagvKxTK_DoCASVpH-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="входит" vertex="1">
+          <mxGeometry relative="1" x="-0.1935" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-38" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.028;entryY=0.4;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;exitX=0.822;exitY=1.067;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" target="xfwiagvKxTK_DoCASVpH-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="301.4" y="260" />
+              <mxPoint x="301.4" y="386" />
+              <mxPoint x="443.4" y="386" />
+            </Array>
+            <mxPoint x="299.9999999999999" y="260.02" as="sourcePoint" />
+            <mxPoint x="421.36" y="386" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-19" connectable="0" parent="xfwiagvKxTK_DoCASVpH-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="поставляется" vertex="1">
+          <mxGeometry relative="1" x="-0.5667" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-44" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-10" connectable="0" parent="xfwiagvKxTK_DoCASVpH-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="указан" vertex="1">
+          <mxGeometry relative="1" x="-0.4533" y="-1" as="geometry">
+            <mxPoint x="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-48" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="245" />
+              <mxPoint x="210" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-18" connectable="0" parent="xfwiagvKxTK_DoCASVpH-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="указывается" vertex="1">
+          <mxGeometry relative="1" x="0.0179" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9_YETEs9D2xkRpqjf8RY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Товар" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-1" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-22" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="выпсукает" vertex="1">
+          <mxGeometry relative="1" x="-0.0353" y="1" as="geometry">
+            <mxPoint x="4" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9_YETEs9D2xkRpqjf8RY-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Фирма" vertex="1">
+          <mxGeometry height="60" width="120" x="414" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-8" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-23" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="входит" vertex="1">
+          <mxGeometry relative="1" x="0.3656" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Линия товара" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Категория товара" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-13" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.125;entryY=0.02;entryDx=0;entryDy=0;endArrow=oval;endFill=1;entryPerimeter=0;" target="xfwiagvKxTK_DoCASVpH-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="60" />
+              <mxPoint x="445" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-25" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляется" vertex="1">
+          <mxGeometry relative="1" x="0.2418" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Заказ" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-20" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="390" />
+              <mxPoint x="730" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-29" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="указана" vertex="1">
+          <mxGeometry relative="1" x="0.8838" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-21" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-15" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="коммуницирует" vertex="1">
+          <mxGeometry relative="1" x="-0.0158" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Фирма-поставшик" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-25" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;startArrow=oval;startFill=1;" target="9_YETEs9D2xkRpqjf8RY-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="40" />
+              <mxPoint x="20" y="40" />
+              <mxPoint x="20" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-1" connectable="0" parent="xfwiagvKxTK_DoCASVpH-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="относится" vertex="1">
+          <mxGeometry relative="1" x="0.1811" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Товарная накладная" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-15" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-7" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляет" vertex="1">
+          <mxGeometry relative="1" x="0.76" y="3" as="geometry">
+            <mxPoint x="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-24" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-14" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="коммуницирует" vertex="1">
+          <mxGeometry relative="1" x="0.1373" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Торговое предприятие" vertex="1">
+          <mxGeometry height="60" width="120" x="-10" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Документ передачи" vertex="1">
+          <mxGeometry height="60" width="120" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-26" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=none;endFill=0;" target="xfwiagvKxTK_DoCASVpH-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-80" y="215" />
+              <mxPoint x="-80" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-11" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляет" vertex="1">
+          <mxGeometry relative="1" x="0.2387" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Документ перемещения" vertex="1">
+          <mxGeometry height="60" width="120" x="-20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-18" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-40" y="480" />
+              <mxPoint x="-40" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-5" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="обрабатывает" vertex="1">
+          <mxGeometry relative="1" x="-0.4256" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-22" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="530" />
+              <mxPoint x="760" y="530" />
+              <mxPoint x="760" y="50" />
+              <mxPoint x="520" y="50" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-17" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляет" vertex="1">
+          <mxGeometry relative="1" x="-0.8866" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-27" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=none;endFill=0;" target="xfwiagvKxTK_DoCASVpH-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-13" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="занимает" vertex="1">
+          <mxGeometry relative="1" x="-0.1267" y="1" as="geometry">
+            <mxPoint x="4" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сотрудник" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Должность" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-36" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-9" connectable="0" parent="xfwiagvKxTK_DoCASVpH-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="содержит" vertex="1">
+          <mxGeometry relative="1" x="0.3265" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xfwiagvKxTK_DoCASVpH-37" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="xfwiagvKxTK_DoCASVpH-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="245" />
+              <mxPoint x="360" y="295" />
+            </Array>
+            <mxPoint x="380" y="250" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-20" connectable="0" parent="xfwiagvKxTK_DoCASVpH-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="входит" vertex="1">
+          <mxGeometry relative="1" x="-0.172" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-6" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.432;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-27" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="имеет" vertex="1">
+          <mxGeometry relative="1" x="-0.0932" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-7" edge="1" parent="1" source="9_YETEs9D2xkRpqjf8RY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.808;entryY=0.053;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-28" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="закупается" vertex="1">
+          <mxGeometry relative="1" x="-0.1668" y="2" as="geometry">
+            <mxPoint x="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-9" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.335;entryY=0.067;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=oval;endFill=1;startArrow=oval;startFill=1;" target="xfwiagvKxTK_DoCASVpH-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-26" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="располагает" vertex="1">
+          <mxGeometry relative="1" x="-0.3837" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-10" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.688;entryY=0.04;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=oval;startFill=1;endArrow=oval;endFill=1;" target="9_YETEs9D2xkRpqjf8RY-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-24" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="указывается" vertex="1">
+          <mxGeometry relative="1" x="-0.1314" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-12" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.892;entryY=0.98;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-8" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="создаёт" vertex="1">
+          <mxGeometry relative="1" x="-0.7146" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-16" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.935;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-6" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляется" vertex="1">
+          <mxGeometry relative="1" x="0.7251" y="-1" as="geometry">
+            <mxPoint x="-31" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-23" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.415;entryY=0.95;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=oval;endFill=1;" target="xfwiagvKxTK_DoCASVpH-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-16" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="передают" vertex="1">
+          <mxGeometry relative="1" x="-0.1037" y="3" as="geometry">
+            <mxPoint y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2drNoF4ZV4-YXvLIUAq-25" edge="1" parent="1" source="xfwiagvKxTK_DoCASVpH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.152;entryY=0.047;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=oval;startFill=1;endArrow=none;endFill=0;" target="xfwiagvKxTK_DoCASVpH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tJwG5WY2c4ipFdS3zgm8-12" connectable="0" parent="f2drNoF4ZV4-YXvLIUAq-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="оформляет" vertex="1">
+          <mxGeometry relative="1" x="0.5749" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
